@@ -1,0 +1,16 @@
+2025-11-22 21:09:42 [main] INFO  TestUtils.Listeners - ========================================
+2025-11-22 21:09:42 [main] INFO  TestUtils.Listeners - TEST SUITE STARTED: General Store Functionality Tests
+2025-11-22 21:09:42 [main] INFO  TestUtils.Listeners - ========================================
+2025-11-22 21:09:57 [main] INFO  Utils.AndroidActions - ℹ INFO: Attempting to press home button
+2025-11-22 21:09:57 [main] INFO  Utils.AndroidActions - ✓ PASS: Successfully pressed home button
+2025-11-22 21:09:57 [main] INFO  TestUtils.Listeners - >>> TEST STARTED: Tests.demoTestOne :: appiumtest
+2025-11-22 21:10:02 [main] INFO  Utils.AndroidActions - ℹ INFO: Attempting to press home button
+2025-11-22 21:10:02 [main] INFO  Utils.AndroidActions - ✓ PASS: Successfully pressed home button
+2025-11-22 21:10:02 [main] INFO  TestUtils.Listeners - <<< TEST PASSED: appiumtest
+2025-11-22 21:10:03 [main] INFO  TestUtils.Listeners - ========================================
+2025-11-22 21:10:03 [main] INFO  TestUtils.Listeners - TEST SUITE FINISHED: General Store Functionality Tests
+2025-11-22 21:10:03 [main] INFO  TestUtils.Listeners - Total Tests: 1
+2025-11-22 21:10:03 [main] INFO  TestUtils.Listeners - Passed: 1
+2025-11-22 21:10:03 [main] INFO  TestUtils.Listeners - Failed: 0
+2025-11-22 21:10:03 [main] INFO  TestUtils.Listeners - Skipped: 0
+2025-11-22 21:10:03 [main] INFO  TestUtils.Listeners - ========================================

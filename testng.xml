@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="Appium Mobile Suite">
+    <listeners>
+        <listener class-name="TestUtils.Listeners"/>
+    </listeners>
+    <test name="General Store Functionality Tests">
+        <classes>
+            <class name="Tests.demoTestOne" />
+            <!-- Add more test classes here -->
+        </classes>
+    </test>
+
+</suite>
